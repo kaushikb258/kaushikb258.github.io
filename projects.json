@@ -12,5 +12,20 @@
     "code": "https://github.com/kaushikb258/pi0_fast",
     "models": "https://huggingface.co/kaushikb258/pi0-fast-libero-mimicgen",
     "visual_label": "π₀-FAST"
+  },
+  {
+    "slug": "real2sim-sam3d",
+    "title": "Real2Sim Environment using SAM 3D",
+    "short_title": "Real2Sim using SAM 3D",
+    "year": 2026,
+    "category": "Robotics · Simulation and demonstration data",
+    "summary": "From object photographs to a contact-based robot environment: SAM 3D reconstruction, Gaussian rendering, IK planning, and demonstration collection for VLA policies such as pi0.5.",
+    "image": "/assets/real2sim-screwdriver.jpg",
+    "image_alt": "Chin, wrist fisheye, side RGB, and elevated point-cloud views of a screwdriver pick-and-place",
+    "body": "content/real2sim-sam3d.html",
+    "code": "https://github.com/kaushikb258/Real2Sim-SAM3D",
+    "models": "https://github.com/kaushikb258/Real2Sim-SAM3D/releases/tag/v1.0.0",
+    "resource_label": "Runtime assets",
+    "visual_label": "SAM 3D → simulation"
   }
 ]
